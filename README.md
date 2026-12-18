@@ -133,7 +133,7 @@
 
 ## git 
 
-- [lexifina/germany-law](https://github.com/lexifina/germany-law) - Germany: law history, one commit per law taking effect: Grundgesetz, federal law, Länder, courts, Bundestag and municipalities (sources so far) · Part of global law
+- [lexifina/germany-law](https://github.com/lexifina/germany-law) - Germany: law history, one commit per law taking effect (sources so far) · Part of global law
 - [stevemao/awesome-git-addons](https://github.com/stevemao/awesome-git-addons) - :sunglasses: A curated list of add-ons that extend/enhance the git CLI.
 - [git-quick-stats/git-quick-stats](https://github.com/git-quick-stats/git-quick-stats) - ▁▅▆▃▅ Git quick statistics is a simple and efficient way to access various statistics in git repository.
 - [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) - A list of cool features of Git and GitHub.
@@ -146,7 +146,7 @@
 
 ## open-data 
 
-- [lexifina/germany-law](https://github.com/lexifina/germany-law) - Germany: law history, one commit per law taking effect: Grundgesetz, federal law, Länder, courts, Bundestag and municipalities (sources so far) · Part of global law
+- [lexifina/germany-law](https://github.com/lexifina/germany-law) - Germany: law history, one commit per law taking effect (sources so far) · Part of global law
 
 ## music 
 
