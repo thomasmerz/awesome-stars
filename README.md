@@ -99,6 +99,7 @@
 - [swift](#swift)
 - [elixir](#elixir)
 - [automation](#automation)
+- [tiktok](#tiktok)
 - [facebook](#facebook)
 - [kubernetes](#kubernetes)
 - [devops](#devops)
@@ -985,6 +986,10 @@
 
 - [spantaleev/matrix-docker-ansible-deploy](https://github.com/spantaleev/matrix-docker-ansible-deploy) - 🐳 Matrix (An open network for secure, decentralized communication) server setup using Ansible and Docker
 - [lowlighter/metrics](https://github.com/lowlighter/metrics) - 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!
+
+## tiktok 
+
+- [d43m0nhLInt3r/socialblocklists](https://github.com/d43m0nhLInt3r/socialblocklists) - Blocklists to block the communication to social networking sites and privacy harming services
 
 ## facebook 
 
